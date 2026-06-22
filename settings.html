@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberShield | Settings</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">System configuration • Notification preferences • Access control</div>
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="logo"><span>Cyber</span>Shield</div>
+      <div class="nav-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="settings.html">Settings</a>
+        <a href="login.html">Login</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="container section">
+    <h1 class="page-title">Settings</h1>
+    <div class="panel">
+      <form class="form" onsubmit="event.preventDefault(); alert('Settings saved (demo).');">
+        <select>
+          <option>Low noise</option>
+          <option selected>Balanced</option>
+          <option>High sensitivity</option>
+        </select>
+        <input placeholder="Alert email" />
+        <input placeholder="SMS number" />
+        <textarea placeholder="Admin notes"></textarea>
+        <button class="btn primary" type="submit">Save Settings</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

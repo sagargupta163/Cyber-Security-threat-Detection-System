@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberShield | Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">Secure analyst login</div>
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="logo"><span>Cyber</span>Shield</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="container section">
+    <div class="two-col">
+      <div class="panel">
+        <h1 class="page-title" style="font-size:30px">Analyst access</h1>
+        <p class="page-sub">Enter your credentials to open the security console.</p>
+      </div>
+      <div class="panel">
+        <form class="form" onsubmit="event.preventDefault(); alert('Login demo only.');">
+          <input type="email" placeholder="Email address" required />
+          <input type="password" placeholder="Password" required />
+          <button class="btn primary" type="submit">Sign In</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

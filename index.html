@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberShield | Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">24/7 threat monitoring • SIEM-style alerts • Real-time security analytics</div>
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="logo"><span>Cyber</span>Shield</div>
+      <div class="search"><input id="searchInput" placeholder="Search alerts, incidents, assets..." /></div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="alerts.html">Alerts</a>
+        <a href="incidents.html">Incidents</a>
+        <a href="login.html">Login</a>
+      </div>
+      <button class="icon-btn" id="alertBtn">🚨 Alerts <span class="badge" id="kpiAlerts">0</span></button>
+    </div>
+  </div>
+
+  <section class="hero container">
+    <div class="hero-card">
+      <div>
+        <h1>Cyber Security Threat Detection System</h1>
+        <p>A realistic SOC-style website for monitoring threats, managing incidents, tracking assets, and visualizing security events across your environment.</p>
+        <div class="cta">
+          <a class="btn primary" href="dashboard.html">Open Dashboard</a>
+          <a class="btn ghost" href="threat-map.html">View Threat Map</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="pulse"></div>
+        <div style="position:relative;text-align:center">
+          <div style="font-size:74px">🛡️</div>
+          <div class="small">Live defense monitoring</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container section">
+    <div class="grid" id="statusCards"></div>
+
+    <div style="height:18px"></div>
+
+    <div class="grid">
+      <div class="card card-pad col-8">
+        <h3 class="panel-title">Recent threat log</h3>
+        <table class="table">
+          <thead>
+            <tr><th>Type</th><th>Severity</th><th>Status</th><th>Source</th><th>Time</th></tr>
+          </thead>
+          <tbody id="threatTableBody"></tbody>
+        </table>
+      </div>
+
+      <div class="card card-pad col-4">
+        <h3 class="panel-title">Live activity</h3>
+        <div class="timeline">
+          <div class="event"><div class="dot danger"></div><div><strong>Critical access attempt blocked</strong><div class="small">Firewall denied external IP</div></div></div>
+          <div class="event"><div class="dot warn"></div><div><strong>Phishing email flagged</strong><div class="small">Mailbox quarantine applied</div></div></div>
+          <div class="event"><div class="dot ok"></div><div><strong>Endpoint scan completed</strong><div class="small">No malware found</div></div></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="alertPanel">
+    <div class="cart-head"><strong>Alert feed</strong></div>
+    <div class="cart-items" id="alertList"></div>
+  </aside>
+
+  <footer class="footer">CyberShield demo interface.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

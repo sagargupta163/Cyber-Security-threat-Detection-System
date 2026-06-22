@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberShield | Incidents</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">Incident management • Triage • Escalation</div>
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="logo"><span>Cyber</span>Shield</div>
+      <div class="search"><input id="searchInput" placeholder="Search incidents..." /></div>
+      <div class="nav-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="alerts.html">Alerts</a>
+        <a href="incidents.html">Incidents</a>
+        <a href="reports.html">Reports</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="container section">
+    <h1 class="page-title">Incident management</h1>
+    <div class="card card-pad">
+      <table class="table">
+        <thead><tr><th>ID</th><th>Title</th><th>Priority</th><th>Owner</th><th>Updated</th></tr></thead>
+        <tbody id="incidentBody"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

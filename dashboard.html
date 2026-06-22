@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberShield | Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">SOC overview • Incident triage • Asset health</div>
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="logo"><span>Cyber</span>Shield</div>
+      <div class="search"><input id="searchInput" placeholder="Search dashboard..." /></div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="alerts.html">Alerts</a>
+        <a href="assets.html">Assets</a>
+        <a href="reports.html">Reports</a>
+      </div>
+      <button class="icon-btn" id="alertBtn">🚨 Alerts <span class="badge" id="kpiAlerts">0</span></button>
+    </div>
+  </div>
+
+  <main class="container section layout">
+    <aside class="sidebar">
+      <div class="card side-panel">
+        <h3 class="panel-title">Navigation</h3>
+        <div class="side-menu">
+          <a class="active" href="dashboard.html">Overview</a>
+          <a href="alerts.html">Alerts</a>
+          <a href="incidents.html">Incidents</a>
+          <a href="assets.html">Assets</a>
+          <a href="threat-map.html">Threat Map</a>
+          <a href="settings.html">Settings</a>
+        </div>
+      </div>
+    </aside>
+
+    <div class="content">
+      <div class="grid" id="statusCards"></div>
+
+      <div style="height:18px"></div>
+
+      <div class="grid">
+        <div class="card card-pad col-7">
+          <h3 class="panel-title">Threat activity chart</h3>
+          <div class="chart-box">Insert your chart library here for real analytics visualization.</div>
+        </div>
+        <div class="card card-pad col-5">
+          <h3 class="panel-title">Incident queue</h3>
+          <table class="table">
+            <thead><tr><th>ID</th><th>Title</th><th>Priority</th></tr></thead>
+            <tbody id="incidentBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div style="height:18px"></div>
+
+      <div class="grid">
+        <div class="card card-pad col-8">
+          <h3 class="panel-title">Recent threat log</h3>
+          <table class="table">
+            <thead>
+              <tr><th>Type</th><th>Severity</th><th>Status</th><th>Source</th><th>Time</th></tr>
+            </thead>
+            <tbody id="threatTableBody"></tbody>
+          </table>
+        </div>
+        <div class="card card-pad col-4">
+          <h3 class="panel-title">System health</h3>
+          <div class="timeline">
+            <div class="event"><div class="dot ok"></div><div><strong>Endpoint coverage 98%</strong><div class="small">12 devices pending update</div></div></div>
+            <div class="event"><div class="dot warn"></div><div><strong>Email filter load high</strong><div class="small">Tuning recommended</div></div></div>
+            <div class="event"><div class="dot danger"></div><div><strong>Cloud policy mismatch</strong><div class="small">Review IAM rules</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="alertPanel">
+    <div class="cart-head"><strong>Alert feed</strong></div>
+    <div class="cart-items" id="alertList"></div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

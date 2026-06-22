@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberShield | Alerts</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">Alert triage • Severity filtering • Resolution workflow</div>
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="logo"><span>Cyber</span>Shield</div>
+      <div class="search"><input id="searchInput" placeholder="Search alerts..." /></div>
+      <div class="nav-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="alerts.html">Alerts</a>
+        <a href="incidents.html">Incidents</a>
+        <a href="assets.html">Assets</a>
+      </div>
+      <button class="icon-btn" id="alertBtn">🚨 Alerts <span class="badge" id="kpiAlerts">0</span></button>
+    </div>
+  </div>
+
+  <main class="container section">
+    <h1 class="page-title">Security alerts</h1>
+    <p class="page-sub">Review active detections, severity, and source systems.</p>
+    <div class="grid" id="alertsGrid"></div>
+  </main>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="alertPanel">
+    <div class="cart-head"><strong>Alert feed</strong></div>
+    <div class="cart-items" id="alertList"></div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

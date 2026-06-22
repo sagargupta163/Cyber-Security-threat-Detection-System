@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberShield | Threat Map</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">Live threat distribution • Global monitoring</div>
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="logo"><span>Cyber</span>Shield</div>
+      <div class="nav-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="alerts.html">Alerts</a>
+        <a href="threat-map.html">Threat Map</a>
+        <a href="reports.html">Reports</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="container section">
+    <h1 class="page-title">Threat map</h1>
+    <p class="page-sub">A visual overview of where suspicious activity is being detected.</p>
+
+    <div class="card card-pad">
+      <div style="position:relative;height:520px;border-radius:18px;background:
+        radial-gradient(circle at 20% 30%, rgba(255,92,122,.16), transparent 14%),
+        radial-gradient(circle at 40% 45%, rgba(50,214,255,.16), transparent 12%),
+        radial-gradient(circle at 68% 38%, rgba(255,184,77,.16), transparent 12%),
+        linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));">
+        <div id="mapNodes"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
